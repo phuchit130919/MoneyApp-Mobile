@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "564942787514",
+    "project_id": "project-csc452-b3a46",
+    "storage_bucket": "project-csc452-b3a46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:564942787514:android:0095938adc2cc350620383",
+        "android_client_info": {
+          "package_name": "com.example.money_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxfxA8I3AzsPNXRpkzV47ng2hXvdZ-pNY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
